@@ -84,6 +84,15 @@ Hello! I'm **Rani Kanhe**, a passionate Web Developer who loves creating modern,
 - MySQL database connectivity.
 - Dynamic data management.
 
+
+### 💻 Priority Scheduling Simulator
+
+An interactive web-based project for understanding and exploring Priority CPU Scheduling.
+
+- 🌐 [Live Website](https://ranikanhe26.github.io/Priority-Scheduling-Simulator/)
+
+
+
 ### 🌐 Personal Portfolio
 
 - Personal developer portfolio website.
