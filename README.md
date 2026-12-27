@@ -84,7 +84,7 @@ Hello! I'm **Rani Kanhe**, a passionate Web Developer who loves creating modern,
 - MySQL database connectivity.
 - Dynamic data management.
 
-🌐 [Live Website](YOUR_LIVE_WEBSITE_LINK) | 💻 [Source Code](https://github.com/ranikanhe26/Glow360)
+💻 [Source Code](https://github.com/ranikanhe26/Glow360) | 💻 [Source Code](https://github.com/ranikanhe26/Glow360)
 
 
 ### 💻 Priority Scheduling Simulator
