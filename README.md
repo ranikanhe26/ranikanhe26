@@ -102,7 +102,7 @@ An interactive web-based project for understanding and exploring Priority CPU Sc
 - Modern and responsive design.
 - Published on GitHub.
 
-🌐 [Live Website](https://ranikanhe26.github.io/Priority-Scheduling-Simulator/)|💻 [Source Code](https://github.com/ranikanhe26/ranikanhe26.github.io)
+🌐 [Live Website](https://ranikanhe26.github.io/)|💻 [Source Code](https://github.com/ranikanhe26/ranikanhe26.github.io)
 
 ## 📊 GitHub Analytics
 
